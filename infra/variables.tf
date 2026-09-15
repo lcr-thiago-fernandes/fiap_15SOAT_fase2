@@ -101,5 +101,5 @@ variable "ecr_keep_last_images" {
 variable "github_repo" {
   description = "Repositorio GitHub (owner/nome) autorizado a assumir a role via OIDC."
   type        = string
-  default     = "lcr-thiago-fernandes/fiap_15SOAT_fase1"
+  default     = "lcr-thiago-fernandes/fiap_15SOAT_fase3"
 }

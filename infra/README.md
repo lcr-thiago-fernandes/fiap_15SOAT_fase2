@@ -15,7 +15,7 @@ privado, repositorio **ECR**, **OIDC do GitHub Actions** (CI do Plano 10) e o **
 | `eks.tf` | `terraform-aws-modules/eks/aws` (~> 20.24) | Cluster EKS + 1 node group (`t3.medium`, 2/1/3), addons, **access entry** admin p/ CI. |
 | `rds.tf` | `aws_db_instance` + SG + subnet group | PostgreSQL 16 `db.t3.micro` 20GB gp3, single-AZ, privado, 5432 so do SG dos nos. |
 | `ecr.tf` | `aws_ecr_repository` + lifecycle | Repo `oficina-api`, scan on push, mantem ultimas 10 imagens. |
-| `iam-github-oidc.tf` | OIDC provider + role + policies | Trust restrita a `repo:lcr-thiago-fernandes/fiap_15SOAT_fase1:*`, ECR push/pull + EKS describe. |
+| `iam-github-oidc.tf` | OIDC provider + role + policies | Trust restrita a `repo:lcr-thiago-fernandes/fiap_15SOAT_fase3:*`, ECR push/pull + EKS describe. |
 | `helm.tf` | `helm_release` metrics-server | metrics-server no `kube-system` (HPA do Plano 08). |
 | `outputs.tf` | outputs | `cluster_name`, `cluster_endpoint`, `ecr_repository_url`, `rds_endpoint`, `github_actions_role_arn`, … |
 

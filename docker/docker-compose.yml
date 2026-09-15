@@ -1,4 +1,4 @@
-name: fiap_15SOAT_fase1
+name: fiap_15SOAT_fase3
 
 services:
   postgres:

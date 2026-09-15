@@ -16,4 +16,4 @@ db_username = "oficina_admin"
 db_password = "TROCAR_use_uma_senha_forte_ou_TF_VAR_db_password"
 
 # OIDC do GitHub:
-github_repo = "lcr-thiago-fernandes/fiap_15SOAT_fase1"
+github_repo = "lcr-thiago-fernandes/fiap_15SOAT_fase3"
