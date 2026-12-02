@@ -37,7 +37,7 @@ jobs:
       TF_VAR_db_username: ${{ secrets.DB_USER }}
       TF_VAR_region: ${{ vars.AWS_REGION }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # OIDC com o role de INFRA (admin), SEPARADO do role de deploy (AWS_ROLE_ARN).
       - name: Configurar credenciais AWS (OIDC — role de infra)
